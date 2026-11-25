@@ -7,8 +7,24 @@ This code analyzes TEM images of diatom valves in an automated fashion using a c
   In a second step, histogram equalization was applied to the region-of-interest, followed by a Meijering filter [2], which is commonly used to detect continuous ridges. The resulting silica network was segmented using a manually determined threshold, which defines a binary mask. Importantly, the threshold was kept constant across all valves across all conditions.<br>
   In a third step, the binary skeleton mask was converted into a graph representation using the skan Python package, which identifies skeleton pixels as nodes or edges based on 8-connectivity. Pixels with three neighbors were classified as branch points, pixels with one neighbor as endpoints, and chains of pixels with exactly two neighbors were collapsed into edges connecting the nearest branch points and/or endpoints.<br>
   The resulting graph was then constructed using the networkx Python package, based on the branch-point/endpoint connectivity table produced by the skan Python package.
-To classify edges of this graph as either radial ribs or transverse connections, a modified minimum spanning tree algorithm was applied. Specifically, edge weights were defined based on length of each segment length and its angle relative to the radial direction. 
+To classify edges of this graph as either radial ribs or transverse connections, a modified minimum spanning tree algorithm was applied. Specifically, edge weights were defined based on length of each segment length and its angle relative to the radial direction.  
+
   
 [1] Yen J.C., Chang F.J., and Chang S. (1995) “A New Criterion for Automatic Multilevel Thresholding” IEEE Trans. on Image Processing, 4(3): 370-378. DOI:10.1109/83.366472 <br>
 [2]  Meijering, E., Jacob, M., Sarria, J. C., Steiner, P., Hirling, H., Unser, M. (2004). Design and validation of a tool for neurite tracing and analysis in fluorescence microscopy images. Cytometry Part A, 58(2), 167-176. DOI:10.1002/cyto.a.20022
 </p>
+
+diatom-rib-lattice/
+├── README.md
+├── LICENSE
+├── .gitignore
+├── requirements.txt
+├── requirements-lock.txt
+├── docs/
+│   └── SETUP_Environment.txt     (or merge it into the README)
+├── notebooks/
+│   └── RibRecognitionDiatoms.ipynb
+├── styles/
+│   └── trial.mplstyle
+└── data/
+    └── example/                  (one small example TEM image, later)
