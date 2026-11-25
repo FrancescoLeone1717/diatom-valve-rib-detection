@@ -9,6 +9,6 @@ This code analyzes TEM images of diatom valves in an automated fashion using a c
   The resulting graph was then constructed using the networkx Python package, based on the branch-point/endpoint connectivity table produced by the skan Python package.
 To classify edges of this graph as either radial ribs or transverse connections, a modified minimum spanning tree algorithm was applied. Specifically, edge weights were defined based on length of each segment length and its angle relative to the radial direction. 
   
-[1] Yen J.C., Chang F.J., and Chang S. (1995) “A New Criterion for Automatic Multilevel Thresholding” IEEE Trans. on Image Processing, 4(3): 370-378. DOI:10.1109/83.366472
+[1] Yen J.C., Chang F.J., and Chang S. (1995) “A New Criterion for Automatic Multilevel Thresholding” IEEE Trans. on Image Processing, 4(3): 370-378. DOI:10.1109/83.366472 <br>
 [2]  Meijering, E., Jacob, M., Sarria, J. C., Steiner, P., Hirling, H., Unser, M. (2004). Design and validation of a tool for neurite tracing and analysis in fluorescence microscopy images. Cytometry Part A, 58(2), 167-176. DOI:10.1002/cyto.a.20022
 </p>
