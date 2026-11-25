@@ -1,0 +1,8 @@
+# 1. create the environment (Python 3.9, name of your choice)
+conda create -n ribs-env python=3.9 -y
+
+# 2. activate it
+conda activate ribs-env
+
+# 3. install the pinned packages with pip, from this folder
+pip install -r requirements.txt -c requirements-lock.txt

@@ -1,0 +1,39 @@
+xtick.labelsize: 13
+ytick.labelsize : 13
+axes.labelsize : 13
+axes.titlesize : 13
+legend.fontsize : 12
+
+axes.titleweight : 14
+
+axes.linewidth : 1.5
+lines.linewidth : 2.5
+lines.markersize : 4.0
+lines.markerfacecolor: white
+
+xtick.major.size : 3
+xtick.major.width : 2
+ytick.major.size : 3
+ytick.major.width : 2
+
+#font.weight : bold
+#axes.labelweight : bold
+
+#axes.edgecolor : [0.3,0.3,0.3]
+#axes.labelcolor : [0.3,0.3,0.3]
+#xtick.color : [0.3,0.3,0.3]
+#ytick.color : [0.3,0.3,0.3]
+#axes.facecolor: [0.3,0.3,0.3]
+
+patch.force_edgecolor : False
+patch.linewidth : 1.5
+
+image.cmap : gray
+
+#font.family: Laksaman
+#font.family: FreeSans
+
+#axes.grid: True
+grid.color  : black
+
+#boxplot.whiskerprops.linewidth: 1.0

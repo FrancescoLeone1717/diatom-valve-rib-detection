@@ -1,0 +1,22 @@
+# Python 3.9 required (mahotas 1.4.13 has no Windows wheel for 3.12).
+# Only the packages imported by the notebook, pinned to the tested versions.
+# Their dependencies are installed automatically.
+# Full original freeze: requirements-lock.txt
+# Install with:  pip install -r requirements.txt -c requirements-lock.txt
+# (the -c file pins the indirect dependencies; without it pip picks a newer
+#  altair that breaks plantcv)
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.1.3
+matplotlib==3.8.2
+scikit-image==0.22.0
+imageio==2.33.0
+opencv-python==4.8.1.78
+mahotas==1.4.13
+plantcv==4.0.1
+skan==0.12.2
+networkx==3.2.1
+shapely==2.0.7
+xlsxwriter==3.1.9
+openpyxl==3.1.5
+ipykernel==6.27.1
