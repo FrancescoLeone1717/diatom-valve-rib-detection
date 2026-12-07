@@ -6,3 +6,6 @@ conda activate ribs-env
 
 # 3. install the pinned packages with pip, from this folder
 pip install -r requirements.txt -c requirements-lock.txt
+
+# 4. Install jupyter notebook within ribs-env 
+python -m pip install notebook
